@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rumah Nusantara — Reservasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo"> Rumah Nusantara</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="reservasi.html" class="active">Reservasi</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-header-overlay"></div>
+    <div class="page-header-content">
+      <span class="label">Pesan Tempat</span>
+      <h1>Reservasi <em>Meja</em></h1>
+      <p>Isi formulir di bawah untuk memesan meja Anda</p>
+    </div>
+  </div>
+
+  <!-- RESERVASI SECTION -->
+  <section class="reservasi-section section">
+    <div class="container reservasi-grid">
+
+      <!-- FORM -->
+      <div class="form-card">
+        <h2>Form <em>Reservasi</em></h2>
+        <p class="form-desc">Lengkapi data berikut. Tim kami akan menghubungi Anda untuk konfirmasi.</p>
+
+        <form class="reservasi-form" id="reservasiForm">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap <span class="req">*</span></label>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required/>
+            </div>
+            <div class="form-group">
+              <label for="telepon">No. Telepon <span class="req">*</span></label>
+              <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Alamat Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="contoh@email.com" required/>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="tanggal">Tanggal Kunjungan <span class="req">*</span></label>
+              <input type="date" id="tanggal" name="tanggal" required/>
+            </div>
+            <div class="form-group">
+              <label for="waktu">Jam Kedatangan <span class="req">*</span></label>
+              <select id="waktu" name="waktu" required>
+                <option value="" disabled selected>Pilih waktu</option>
+                <option value="10:00">10.00 WIB</option>
+                <option value="11:00">11.00 WIB</option>
+                <option value="12:00">12.00 WIB</option>
+                <option value="13:00">13.00 WIB</option>
+                <option value="17:00">17.00 WIB</option>
+                <option value="18:00">18.00 WIB</option>
+                <option value="19:00">19.00 WIB</option>
+                <option value="20:00">20.00 WIB</option>
+                <option value="21:00">21.00 WIB</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="jumlah">Jumlah Tamu <span class="req">*</span></label>
+              <select id="jumlah" name="jumlah" required>
+                <option value="" disabled selected>Pilih jumlah</option>
+                <option value="1">1 orang</option>
+                <option value="2">2 orang</option>
+                <option value="3">3 orang</option>
+                <option value="4">4 orang</option>
+                <option value="5">5 orang</option>
+                <option value="6">6 orang</option>
+                <option value="7-10">7–10 orang</option>
+                <option value="10+">Lebih dari 10 orang</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="meja">Preferensi Meja</label>
+              <select id="meja" name="meja">
+                <option value="indoor">Indoor (Dalam ruangan)</option>
+                <option value="outdoor">Outdoor (Teras)</option>
+                <option value="vip">VIP Room</option>
+                <option value="bebas">Bebas (Terserah)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Acara Khusus?</label>
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="acara" value="ulang-tahun"/> 🎂 Ulang Tahun
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="acara" value="anniversary"/> 💑 Anniversary
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="acara" value="bisnis"/> 💼 Makan Bisnis
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="acara" value="keluarga"/> 👨‍👩‍👧 Reuni Keluarga
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="alergi">Alergi / Pantangan Makanan</label>
+            <input type="text" id="alergi" name="alergi" placeholder="Contoh: tidak suka pedas, alergi seafood"/>
+          </div>
+
+          <div class="form-group">
+            <label for="catatan">Catatan Tambahan</label>
+            <textarea id="catatan" name="catatan" rows="4" placeholder="Ada permintaan khusus? Tuliskan di sini..."></textarea>
+          </div>
+
+          <div class="form-group form-check">
+            <label class="checkbox-label">
+              <input type="checkbox" name="setuju" required/>
+              Saya menyetujui <a href="#">syarat dan ketentuan</a> yang berlaku <span class="req">*</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">✅ Kirim Reservasi</button>
+        </form>
+
+        <!-- SUCCESS MESSAGE -->
+        <div class="success-msg" id="successMsg">
+          <div class="success-icon">🎉</div>
+          <h3>Reservasi Berhasil Dikirim!</h3>
+          <p>Terima kasih! Tim kami akan menghubungi Anda dalam 1×24 jam untuk konfirmasi reservasi.</p>
+          <a href="index.html" class="btn  btn-tes" style="margin-top:1.5rem;">Kembali ke Beranda</a>
+        </div>
+      </div>
+
+      <!-- SIDEBAR INFO -->
+      <div class="reservasi-info">
+        <div class="info-card">
+          <h3>📍 Lokasi</h3>
+          <p>Jl. Raya Kuliner No. 88<br/>Makassar, Sulawesi Selatan<br/>Indonesia 90111</p>
+        </div>
+        <div class="info-card">
+          <h3>🕐 Jam Operasional</h3>
+          <table class="hours-table">
+            <tr><td>Senin – Jumat</td><td>10.00 – 22.00</td></tr>
+            <tr><td>Sabtu</td><td>09.00 – 23.00</td></tr>
+            <tr><td>Minggu</td><td>09.00 – 23.00</td></tr>
+            <tr class="closed"><td>Hari Libur Nasional</td><td>Tutup</td></tr>
+          </table>
+        </div>
+        <div class="info-card">
+          <h3>📞 Hubungi Kami</h3>
+          <p>Telepon: (0411) 123-4567</p>
+          <p>WhatsApp: 0812-3456-7890</p>
+          <p>Email: reservasi@rumahnusantara.id</p>
+        </div>
+        <div class="info-card info-card-accent">
+          <h3>💡 Info Reservasi</h3>
+          <ul>
+            <li>Reservasi minimal 2 jam sebelum kedatangan</li>
+            <li>Meja dijamin selama 30 menit</li>
+            <li>Pembatalan harap konfirmasi 1 jam sebelumnya</li>
+            <li>Grup 10+ orang hubungi langsung</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">🍜 Rumah Nusantara</div>
+        <p>Jl. Raya Kuliner No. 88, Makassar<br/>📞 (0411) 123-4567<br/>✉️ info@rumahnusantara.id</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservasi.html">Reservasi</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Jam Buka</h4>
+        <p>Senin – Jumat: 10.00 – 22.00</p>
+        <p>Sabtu – Minggu: 09.00 – 23.00</p>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 Rumah Nusantara. Dibuat dengan ❤️ oleh Tim Kami.</div>
+  </footer>
+</body>
+</html>
